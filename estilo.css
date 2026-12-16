@@ -1,0 +1,172 @@
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.menu {
+    background-color: #080808;
+    padding: 15px 0;
+    border-bottom: 2px solid #b30000;
+}
+
+.logo {
+    color: #e00000;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0;
+}
+
+.menu-links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+.menu-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.menu-links a:hover {
+    color: #e00000;
+}
+
+.banner {
+    background: linear-gradient(90deg, #240000, #111111);
+    padding: 60px 0;
+}
+
+.banner h1 {
+    color: #e00000;
+    font-size: 75px;
+    font-weight: bold;
+}
+
+.banner h3 {
+    color: white;
+}
+
+.imagem-dexter {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.titulo {
+    color: #e00000;
+    font-weight: bold;
+    border-left: 5px solid #e00000;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+.texto-sobre {
+    background-color: #242424;
+    padding: 25px;
+    border-radius: 10px;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.imagem-miami {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-dexter {
+    background-color: #202020;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.card-dexter:hover {
+    transform: translateY(-5px);
+    border-color: #e00000;
+}
+
+.card-dexter img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-conteudo {
+    padding: 20px;
+}
+
+.card-dexter h4 {
+    color: #e00000;
+    font-weight: bold;
+}
+
+.card-dexter p {
+    color: #dddddd;
+}
+
+.botao-dexter {
+    display: inline-block;
+    background-color: #c90000;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+.botao-dexter:hover {
+    background-color: #8f0000;
+    color: white;
+}
+
+.rodape {
+    background-color: #080808;
+    border-top: 3px solid #b30000;
+    padding: 25px 0;
+    margin-top: 30px;
+}
+
+.rodape p {
+    margin: 5px;
+    color: #cccccc;
+}
+
+@media (max-width: 767px) {
+    .menu-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .banner {
+        text-align: center;
+        padding: 35px 0;
+    }
+
+    .banner h1 {
+        font-size: 50px;
+    }
+
+    .imagem-dexter {
+        margin-top: 25px;
+        height: 220px;
+    }
+
+    .texto-sobre {
+        margin-bottom: 20px;
+    }
+}
